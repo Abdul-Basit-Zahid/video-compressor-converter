@@ -1,0 +1,16 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Converted videos",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Results with download links",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "files": {
+            "type": "string",
+            "title": "All files",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys"
+        }
+    }
+}

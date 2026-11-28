@@ -1,0 +1,130 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "inputUrl": {
+                "type": "string"
+            },
+            "status": {
+                "type": "string",
+                "description": "done, not-smaller (free), skipped-limit (free) or failed (free)."
+            },
+            "task": {
+                "type": "string"
+            },
+            "outputUrl": {
+                "type": "string",
+                "description": "Download link."
+            },
+            "outputKey": {
+                "type": "string"
+            },
+            "inputMB": {
+                "type": "number"
+            },
+            "outputMB": {
+                "type": "number"
+            },
+            "savedPercent": {
+                "type": "integer"
+            },
+            "inputSeconds": {
+                "type": "number"
+            },
+            "outputSeconds": {
+                "type": "number"
+            },
+            "inputWidth": {
+                "type": "integer"
+            },
+            "inputHeight": {
+                "type": "integer"
+            },
+            "outputWidth": {
+                "type": "integer"
+            },
+            "outputHeight": {
+                "type": "integer"
+            },
+            "outputFormat": {
+                "type": "string"
+            },
+            "billedMinutes": {
+                "type": "integer"
+            },
+            "billedAs": {
+                "type": "string"
+            },
+            "processingSeconds": {
+                "type": "number"
+            },
+            "message": {
+                "type": "string"
+            },
+            "error": {
+                "type": "string",
+                "description": "Why it failed. Failed videos are not charged."
+            }
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Videos",
+            "transformation": {
+                "fields": [
+                    "outputUrl",
+                    "status",
+                    "inputMB",
+                    "outputMB",
+                    "savedPercent",
+                    "outputSeconds",
+                    "outputWidth",
+                    "outputHeight",
+                    "inputUrl",
+                    "message",
+                    "error"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "outputUrl": {
+                        "label": "Download",
+                        "format": "link"
+                    },
+                    "status": {
+                        "label": "Status"
+                    },
+                    "inputMB": {
+                        "label": "Before (MB)"
+                    },
+                    "outputMB": {
+                        "label": "After (MB)"
+                    },
+                    "savedPercent": {
+                        "label": "Saved %"
+                    },
+                    "outputSeconds": {
+                        "label": "Seconds"
+                    },
+                    "outputWidth": {
+                        "label": "Width"
+                    },
+                    "outputHeight": {
+                        "label": "Height"
+                    },
+                    "inputUrl": {
+                        "label": "Original"
+                    },
+                    "message": {
+                        "label": "Note"
+                    },
+                    "error": {
+                        "label": "Error"
+                    }
+                }
+            }
+        }
+    }
+}

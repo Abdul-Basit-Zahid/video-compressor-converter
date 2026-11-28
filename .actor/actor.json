@@ -1,0 +1,18 @@
+{
+    "actorSpecification": 1,
+    "name": "video-compressor-converter",
+    "title": "Video Compressor & Converter (MP4, WebM, MP3)",
+    "description": "Compress your own videos, shrink them to a target size, convert to MP4 or WebM, trim, or save the sound as MP3. Paste direct file links or use a dataset. Files that can't be read, and compressed results that aren't smaller, are free.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "minMemoryMbytes": 2048,
+    "maxMemoryMbytes": 4096,
+    "defaultMemoryMbytes": 4096,
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile",
+    "readme": "../README.md"
+}

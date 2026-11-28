@@ -1,0 +1,139 @@
+{
+    "title": "Video Compressor & Converter",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "videoUrls": {
+            "title": "Video links",
+            "type": "array",
+            "description": "Direct links to your own video or audio files (MP4, MOV, MKV, WebM, AVI and more), up to 500 MB and 60 minutes each. The word sample uses a short test video that comes with the Actor. Pages on video sites are not supported.",
+            "editor": "stringList",
+            "prefill": [
+                "sample"
+            ]
+        },
+        "task": {
+            "title": "What to do",
+            "type": "string",
+            "description": "Compress makes the file smaller (not charged if it isn't smaller). Convert changes the format at high quality. MP3 saves just the sound.",
+            "editor": "select",
+            "enum": [
+                "compress",
+                "convert",
+                "mp3"
+            ],
+            "enumTitles": [
+                "Compress video",
+                "Convert video",
+                "Save the sound as MP3"
+            ],
+            "default": "compress"
+        },
+        "outputFormat": {
+            "title": "Video format",
+            "type": "string",
+            "description": "MP4 plays almost everywhere. WebM is a web format.",
+            "editor": "select",
+            "enum": [
+                "mp4",
+                "webm"
+            ],
+            "enumTitles": [
+                "MP4 (H.264)",
+                "WebM (VP8)"
+            ],
+            "default": "mp4"
+        },
+        "quality": {
+            "title": "Compression",
+            "type": "string",
+            "description": "Used by Compress when no target size is set.",
+            "editor": "select",
+            "enum": [
+                "small",
+                "balanced",
+                "high"
+            ],
+            "enumTitles": [
+                "Smallest file",
+                "Balanced",
+                "Best quality"
+            ],
+            "default": "balanced"
+        },
+        "targetSizeMb": {
+            "title": "Target size (MB)",
+            "type": "integer",
+            "description": "Compress to at most this many megabytes, for example 10. 0 means no target. A small target gets a smaller picture, which looks better.",
+            "minimum": 0,
+            "maximum": 500,
+            "default": 0
+        },
+        "maxResolution": {
+            "title": "Largest picture size",
+            "type": "string",
+            "description": "The short side of the picture. Videos are never enlarged. The most is 1080.",
+            "editor": "select",
+            "enum": [
+                "1080",
+                "720",
+                "480",
+                "360",
+                "original"
+            ],
+            "enumTitles": [
+                "1080p",
+                "720p",
+                "480p",
+                "360p",
+                "Keep (up to 1080p)"
+            ],
+            "default": "720"
+        },
+        "startSeconds": {
+            "title": "Start at (seconds)",
+            "type": "integer",
+            "description": "Cut off the beginning.",
+            "minimum": 0,
+            "default": 0,
+            "sectionCaption": "Trim and sound"
+        },
+        "endSeconds": {
+            "title": "End at (seconds)",
+            "type": "integer",
+            "description": "Cut off everything after this point. 0 means the end of the video.",
+            "minimum": 0,
+            "default": 0
+        },
+        "removeAudio": {
+            "title": "Remove sound",
+            "type": "boolean",
+            "description": "Make a silent video.",
+            "default": false
+        },
+        "datasetId": {
+            "title": "Dataset with video links",
+            "type": "string",
+            "description": "Process every video link in a dataset. When you connect this Actor as an integration, use {{resource.defaultDatasetId}}.",
+            "editor": "resourcePicker",
+            "resourceType": "dataset",
+            "resourcePermissions": [
+                "READ"
+            ],
+            "sectionCaption": "Videos from a dataset"
+        },
+        "urlField": {
+            "title": "Link field",
+            "type": "string",
+            "description": "The dataset field that holds the video link. Leave empty to detect common names.",
+            "editor": "textfield"
+        },
+        "maxVideos": {
+            "title": "Max videos",
+            "type": "integer",
+            "description": "Process at most this many. 0 means all.",
+            "minimum": 0,
+            "default": 0
+        }
+    }
+}
