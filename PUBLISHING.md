@@ -51,3 +51,8 @@ Main rival gazidev/media-converter, read 28 Nov: SD $0.008, 720p $0.025, 1080p $
 28 Nov, user approved: titles changed from "HD/SD video minute" to "HD/SD minute" because the Console showed "HD videos minute". Amounts and minimum unchanged (checked by API); applied immediately. Right after saving, the Console header read "1,000 HD minute" and the public .md page still read "hd video minutes" (possibly cached).
 
 Watch run costs against earnings (especially 4K inputs), Issues, and the daily test.
+
+
+## 30 November 2026: listing text correction
+
+- Listing text corrected: there is no CRF setting (choose a quality level or a target size). The tool itself is unchanged. Removed the badge header and the link to the switched-off YouTube Transcript tool.

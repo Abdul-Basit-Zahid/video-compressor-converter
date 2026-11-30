@@ -1,5 +1,9 @@
 # Changelog
 
+## Listing correction (30 November 2026)
+
+- Listing text corrected: there is no CRF setting (choose a quality level or a target size). The tool itself is unchanged.
+
 ## Faster processing (28 November 2026)
 
 - Videos above 30 frames a second are saved at 30 fps or less.
