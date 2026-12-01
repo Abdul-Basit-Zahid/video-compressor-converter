@@ -1,5 +1,10 @@
 # Changelog
 
+## 1 Dec 2026
+
+- Added a credit and licence note for FFmpeg to the instructions. The way the tool works is unchanged.
+- Added a description of the files a run saves, so they are labelled on Apify. The way the tool works is unchanged.
+
 ## Listing correction (30 November 2026)
 
 - Listing text corrected: there is no CRF setting (choose a quality level or a target size). The tool itself is unchanged.

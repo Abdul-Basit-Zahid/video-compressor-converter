@@ -62,6 +62,10 @@ Statuses: `done`, `not-smaller` (compressing didn't help; free), `skipped-limit`
 - Videos are processed one after another. For long videos, raise the **timeout** in Run options. A run that was restarted or resurrected skips videos it already finished.
 - **Direct file links only.** Pages on video sites (such as YouTube or TikTok) and playlist files (HLS, DASH) are refused. Private network addresses are refused too.
 
+## Credits
+
+Video work is done by [FFmpeg](https://ffmpeg.org/), installed from Debian's own package and run as a separate program. That build includes the x264 encoder, so it is covered by the GNU GPL; see [FFmpeg's licence page](https://ffmpeg.org/legal.html). This Actor is independent and isn't endorsed by the FFmpeg project. Some video formats may be covered by patents in some countries.
+
 ## Rules
 
 Process only videos you own or have permission to use. This Actor isn't a downloader.

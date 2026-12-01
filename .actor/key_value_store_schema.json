@@ -1,0 +1,16 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Video run files",
+  "collections": {
+    "media": {
+      "keyPrefix": "video-",
+      "title": "Converted files",
+      "description": "The compressed, converted or audio files."
+    },
+    "summary": {
+      "key": "OUTPUT",
+      "title": "Run summary",
+      "description": "Counts and settings for the finished run."
+    }
+  }
+}
